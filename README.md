@@ -1,7 +1,7 @@
-# Cars Dealership Full-Stack Application
+# fullstack_developer_capstone
 
-Este proyecto es una aplicación web responsiva para un concesionario de automóviles nacional. 
-Permite a los usuarios ver las sucursales del concesionario y enviar reseñas.
+Este proyecto es una aplicación web full-stack responsiva para un concesionario de automóviles (Cars Dealership).
+Permite a los usuarios ver las sucursales del concesionario, iniciar sesión y enviar reseñas.
 
 ## Tecnologías
 - Frontend: React, Bootstrap
@@ -10,9 +10,7 @@ Permite a los usuarios ver las sucursales del concesionario y enviar reseñas.
 - CI/CD: GitHub Actions
 - Despliegue: Docker, IBM Cloud Code Engine
 
-## Endpoints Principales
+## Endpoints
 - `GET /djangoapp/get_dealers`: Obtiene todos los concesionarios.
 - `GET /djangoapp/get_dealers/<state>`: Obtiene concesionarios por estado.
-- `GET /djangoapp/dealer/<id>`: Obtiene detalles de un concesionario.
 - `POST /djangoapp/login`: Inicia sesión.
-- `POST /djangoapp/logout`: Cierra sesión.
